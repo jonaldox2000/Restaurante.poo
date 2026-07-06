@@ -95,7 +95,7 @@ def alternar_estado_restaurante():
     try:
         idx = int(input("\nDigite o número para alterar o status: ")) - 1
         if 0 <= idx < len(restaurantes):
-            # Inverte o valor booleano
+            
             restaurantes[idx]["ativo"] = not restaurantes[idx]["ativo"]
             status_atual = "Ativo" if restaurantes[idx]["ativo"] else "Inativo"
             print(f"Status alterado para [{status_atual}] com sucesso!")
@@ -176,4 +176,4 @@ def exibir_cardapio():
 if __name__ == "__main__":
     menu()
 
-    os.system('cls')
+    
